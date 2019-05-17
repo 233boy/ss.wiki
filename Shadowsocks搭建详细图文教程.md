@@ -12,24 +12,12 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 2015年8月22日，Shadowsocks 原作者 Clowwindy 称受到了中国政府的压力，宣布停止维护此计划（项目）并移除其个人页面所存储的源代码。<br />
 简介来源：<a href="https://zh.wikipedia.org/wiki/Shadowsocks" rel="nofollow" target="_blank">https://zh.wikipedia.org/wiki/Shadowsocks</a></p>
 
-<h2 id="备注">备注</h2>
-
-<p>此教程使用 Windows 系统，如果你是 Mac 用户，需要自行解决 SSH 的登录使用问题，其实也很简单的啦。</p>
-
-<blockquote>
-<p>如果你懒得搭建，可以直接购买商家提供的服务：<a href="https://affping.com/to/bwgjms/post/how-to-buy-justmysocks/" target="_blank">
-     搬瓦工机场 Just My Socks  
-</a>
-</p>
-</blockquote>
-
 <h2 id="购买一个vps">购买一个VPS</h2>
 
-<p><strong>拥有一个 VPS 是必需的。</strong><br />
-选择合适的VPS套餐，VPS套餐来自：<a href="https://affpass.com/go/bwg" rel="nofollow" target="_blank">搬瓦工（Bandwagon Host）</a><br />
-推荐使用搬瓦工 6.25% 优惠码：<a href="https://affpass.com/go/bwg" rel="nofollow" target="_blank">BWH26FXH3HIQ</a></p>
+<p><strong>想要搭建 Shadowsocks 必须拥有一个 VPS。</strong><br />
+我们推荐使用：<a href="https://affpass.com/go/bwg" rel="nofollow" target="_blank">搬瓦工（Bandwagon Host）</a> VPS 来搭建ss，搬瓦工是一个对中国用户极度友好的 VPS 商家，有香港，CN2 GIA 优化线路，并且支持支付宝付款，当然也是支持退款的！</p>
 
-<p>推荐购买的套餐如下</p>
+<p>推荐购买的搬瓦工套餐如下</p>
 
 <table>
 <thead>
@@ -518,7 +506,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 将 VPS 添加到购物车</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf1684742682.png" alt="Add to Cart">
+<img src="https://i.loli.net/2018/11/18/5bf1684742682.png" alt="Add to Cart" loading="lazy">
 
 
 <p>说明一下，在Billing Cycle选项那里选择：<code>$xxxx USD Annually</code>，按年付的意思<br />
@@ -535,21 +523,21 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 输入优惠码之后点击 <code>Validate Code &gt;&gt;</code></p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf168474423c.png" alt="输入优惠码">
+<img src="https://i.loli.net/2018/11/18/5bf168474423c.png" alt="输入优惠码" loading="lazy">
 
 
 <p>然后点击 <code>Checkout</code><br />
 如下图所示：已经使用搬瓦工优惠码</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf1684703cec.png" alt="Checkout">
+<img src="https://i.loli.net/2018/11/18/5bf1684703cec.png" alt="Checkout" loading="lazy">
 
 
 <p>然后会提示你注册账号 （如果你没账号或者还没登录）<br />
 请按照下面图片提示来填写~</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf16da6832c6.png" alt="Checkout now">
+<img src="https://i.loli.net/2018/11/18/5bf16da6832c6.png" alt="Checkout now" loading="lazy">
 
 
 <p>要注意的是，Country 选项记得选择 <code>China</code>，Payment Method 选择 <code>Alipay</code><br />
@@ -562,7 +550,7 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 之后便会跳转到支付宝付款界面，完成付款即可</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf1684732175.png" alt="Pay now">
+<img src="https://i.loli.net/2018/11/18/5bf1684732175.png" alt="Pay now" loading="lazy">
 
 
 <h2 id="获取vps信息">获取VPS信息</h2>
@@ -573,14 +561,14 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 如果出现以下界面，稍等一会，等待资源分配即可。</p>
 
 
-<img src="https://i.loli.net/2017/09/05/59ae8a8fc83e2.jpg" alt="Task in progress">
+<img src="https://i.loli.net/2017/09/05/59ae8a8fc83e2.jpg" alt="Task in progress" loading="lazy">
 
 
 <p>等待两三分钟，刷新一下。<br />
 这是已经在运行的界面，请记下 <code>IP address</code> 然后点击 <code>stop</code></p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf1684733cec.png" alt="停止VPS">
+<img src="https://i.loli.net/2018/11/18/5bf1684733cec.png" alt="停止VPS" loading="lazy">
 
 
 <p>当出现：Great Success! Virtual server will stop in a few seconds. 相关提示<br />
@@ -590,7 +578,7 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 然后点击 <code>Reload</code></p>
 
 
-<img src="https://i.loli.net/2018/11/12/5be904c32f31b.jpg" alt="Install new OS">
+<img src="https://i.loli.net/2018/11/12/5be904c32f31b.jpg" alt="Install new OS" loading="lazy">
 
 
 <p>当点击 <code>Reload</code> 之后，稍等片刻将会出现下图所示的界面，<br />
@@ -599,7 +587,7 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 一个是root密码，一个是SSH端口</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf168473b33d.png" alt="Reload">
+<img src="https://i.loli.net/2018/11/18/5bf168473b33d.png" alt="Reload" loading="lazy">
 
 
 <p>OK，这时我们已经获取到VPS的信息了。</p>
@@ -617,13 +605,13 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 <p>这是一个绿色版本的 Xshell ，打开链接后，就点击 <code>下载</code>，下载好了之后，就双击打开，然后点击 <code>浏览...</code> 可以选择解压的路径，比如说 D 盘，之后再选择 <code>解压</code> 即可。</p>
 
 
-<img src="https://i.loli.net/2018/12/27/5c24f0c995b84.jpg" alt="解压 Xshell">
+<img src="https://i.loli.net/2018/12/27/5c24f0c995b84.jpg" alt="解压 Xshell" loading="lazy">
 
 
 <p>然后在解压的目录找到 <code>Xshell+Xftp 绿色版本</code> 文件夹，打开它，之后找到 <code>!安装.bat</code> 并且右键选择 <code>以管理员身份运行</code>，安装完成后会有一个提示窗口，关闭即可。这样来就安装好了 Xshell</p>
 
 
-<img src="https://i.loli.net/2018/12/27/5c24f0c9994a4.jpg" alt="安装 Xshell">
+<img src="https://i.loli.net/2018/12/27/5c24f0c9994a4.jpg" alt="安装 Xshell" loading="lazy">
 
 
 <h2 id="登录vps">登录VPS</h2>
@@ -631,37 +619,37 @@ Location 选择: <code>HK - Hong Kong xxxxx</code> （如果你购买的是香�
 <p>在桌面找到 Xshell ，打开它，新建一个会话。</p>
 
 
-<img src="https://i.loli.net/2018/12/27/5c24f0c8d78f6.jpg" alt="新建会话">
+<img src="https://i.loli.net/2018/12/27/5c24f0c8d78f6.jpg" alt="新建会话" loading="lazy">
 
 
 <p>主机写上你的 VPS IP 地址，端口写上 SSH 端口。</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf1684735776.png" alt="new">
+<img src="https://i.loli.net/2018/11/18/5bf1684735776.png" alt="new" loading="lazy">
 
 
 <p>之后点击 用户身份验证，用户名：<code>root</code>，密码：你的 root 密码。然后点击确定</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf1684737f3c.png" alt="user-and-passwd">
+<img src="https://i.loli.net/2018/11/18/5bf1684737f3c.png" alt="user-and-passwd" loading="lazy">
 
 
 <p>之后选择连接。</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf1684739aab.png" alt="连接">
+<img src="https://i.loli.net/2018/11/18/5bf1684739aab.png" alt="连接" loading="lazy">
 
 
 <p>然后会提示SSH安全警告，选择，接受并保存。</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf15f4b04c72.png" alt="SSH 安全警告">
+<img src="https://i.loli.net/2018/11/18/5bf15f4b04c72.png" alt="SSH 安全警告" loading="lazy">
 
 
 <p>这是登录成功后的界面</p>
 
 
-<img src="https://i.loli.net/2018/11/18/5bf15f4b0cd33.png" alt="登陆成功">
+<img src="https://i.loli.net/2018/11/18/5bf15f4b0cd33.png" alt="登陆成功" loading="lazy">
 
 
 <p>OK，搞定了登录那么就可以开始安装 Shadowsocks 了。</p>
@@ -686,7 +674,7 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 先选择安装，即是输入 <code>1</code> ，然后你需要配置一下 Shadowsocks，端口，密码，协议</p>
 
 
-<img src="https://i.loli.net/2018/11/15/5bed24b2c4522.png" alt="配置 Shadowsocks">
+<img src="https://i.loli.net/2018/11/15/5bed24b2c4522.png" alt="配置 Shadowsocks" loading="lazy">
 
 
 <p>备注：协议建议使用默认的，也就是 chacha20-ietf-poly1305，端口或者密码的话，随便你喜欢咯。<br />
@@ -698,7 +686,7 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 <p>当出现下图所示证明 Shadowsocks 已经安装完成，你可以尝试使用客户端去连接一下是否可用了。</p>
 
 
-<img src="https://i.loli.net/2018/11/15/5bed24b2b5ac1.png" alt="Shadowsocks 配置信息">
+<img src="https://i.loli.net/2018/11/15/5bed24b2b5ac1.png" alt="Shadowsocks 配置信息" loading="lazy">
 
 
 <h2 id="shadowsocks-管理面板">Shadowsocks 管理面板</h2>
@@ -706,7 +694,7 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 <p>为了方便你管理 Shadowsocks，此脚本有一个管理面板，输入 <code>ss</code> 即可查看</p>
 
 
-<img src="https://i.loli.net/2018/11/15/5bed24b2b5c84.png" alt="Shadowsocks 管理面板">
+<img src="https://i.loli.net/2018/11/15/5bed24b2b5c84.png" alt="Shadowsocks 管理面板" loading="lazy">
 
 
 <h2 id="快速管理">快速管理</h2>
