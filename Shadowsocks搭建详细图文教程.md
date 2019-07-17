@@ -37,45 +37,45 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <tr>
 <td align="center">香港</td>
 <td align="center">2 核</td>
-<td align="center">8192 MB</td>
-<td align="center">160 GB</td>
+<td align="center">2048 MB</td>
+<td align="center">40 GB</td>
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
-<td align="center"><strong>$79.99 / 月</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/64" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><strong>$89.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/95" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
 <td align="center">香港</td>
 <td align="center">4 核</td>
+<td align="center">4096 MB</td>
+<td align="center">80 GB</td>
+<td align="center">1 G</td>
+<td align="center">1000GB / 月</td>
+<td align="center">$155.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/96" rel="nofollow" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">香港</td>
+<td align="center">6 核</td>
+<td align="center">8192 MB</td>
+<td align="center">160 GB</td>
+<td align="center">1 G</td>
+<td align="center">2000GB / 月</td>
+<td align="center">$299.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/97" rel="nofollow" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center">香港</td>
+<td align="center">8 核</td>
 <td align="center">16384 MB</td>
 <td align="center">320 GB</td>
 <td align="center">1 G</td>
-<td align="center">1000GB / 月</td>
-<td align="center">$159.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/65" rel="nofollow" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">香港</td>
-<td align="center">6 核</td>
-<td align="center">32768 MB</td>
-<td align="center">640 GB</td>
-<td align="center">1 G</td>
-<td align="center">2000GB / 月</td>
-<td align="center">$319.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/77" rel="nofollow" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center">香港</td>
-<td align="center">6 核</td>
-<td align="center">32768 MB</td>
-<td align="center">640 GB</td>
-<td align="center">1 G</td>
 <td align="center">4000GB / 月</td>
-<td align="center">$599.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/78" rel="nofollow" target="_blank">购买</a></td>
+<td align="center">$589.99 / 月</td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/98" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -97,7 +97,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>2.5 G</strong></td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$65.99 / 半年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/87" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/87" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -108,7 +108,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>2.5 G</strong></td>
 <td align="center">2000GB / 月</td>
 <td align="center">$69.99 / 季</td>
-<td align="center"><a href="https://affpass.com/go/bwg/88" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/88" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -119,7 +119,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>2.5 G</strong></td>
 <td align="center">3000GB / 月</td>
 <td align="center">$49.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/89" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/89" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -130,7 +130,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>5 G</strong></td>
 <td align="center">5000GB / 月</td>
 <td align="center">$75.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/90" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/90" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -141,7 +141,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>5 G</strong></td>
 <td align="center">8000GB / 月</td>
 <td align="center">$139.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/91" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/91" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -152,7 +152,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>10 G</strong></td>
 <td align="center">10000GB / 月</td>
 <td align="center">$249.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/92" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/92" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -163,7 +163,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>10 G</strong></td>
 <td align="center">12000GB / 月</td>
 <td align="center">$479.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/93" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/93" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -185,7 +185,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
 <td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/94" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/94" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -196,7 +196,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$25.99 / 季</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/72" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/72" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -207,7 +207,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">2000GB / 月</td>
 <td align="center">$51.99 / 季</td>
-<td align="center"><a href="https://affpass.com/go/bwg/73" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/73" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -218,7 +218,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">3000GB / 月</td>
 <td align="center">$32.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/74" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/74" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -229,7 +229,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">5000GB / 月</td>
 <td align="center">$62.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/75" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/75" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -240,7 +240,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">8000GB / 月</td>
 <td align="center">$119.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/76" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/76" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -262,7 +262,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/57" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/57" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -273,7 +273,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">2000GB / 月</td>
 <td align="center">$52.99 / 半年</td>
-<td align="center"><a href="https://affpass.com/go/bwg/58" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/58" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -284,7 +284,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">3000GB / 月</td>
 <td align="center">$59.99 / 季</td>
-<td align="center"><a href="https://affpass.com/go/bwg/59" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/59" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -295,7 +295,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">5000GB / 月</td>
 <td align="center">$39.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/67" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/67" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -306,7 +306,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">8000GB / 月</td>
 <td align="center">$79.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/68" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/68" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -328,7 +328,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">1 TB / 月</td>
 <td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/44" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/44" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -339,7 +339,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">2 TB / 月</td>
 <td align="center">$52.99 / 半年</td>
-<td align="center"><a href="https://affpass.com/go/bwg/45" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/45" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -350,7 +350,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">3 TB / 月</td>
 <td align="center">$19.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/46" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/46" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -361,7 +361,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">4 TB / 月</td>
 <td align="center">$39.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/47" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/47" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -372,7 +372,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">5 TB / 月</td>
 <td align="center">$79.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/48" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/48" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -383,7 +383,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">6 TB / 月</td>
 <td align="center">$119.99 / 月</td>
-<td align="center"><a href="https://affpass.com/go/bwg/49" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/49" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 </tbody>
 </table>
@@ -414,7 +414,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">1 TB / 月</td>
 <td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/44" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/44" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -425,7 +425,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/57" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/57" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -436,7 +436,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
 <td align="center"><strong>$49.99 / 年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/94" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/94" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -447,7 +447,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center">1 G</td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$25.99 / 季</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/72" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/72" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -458,18 +458,18 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 <td align="center"><strong>2.5 G</strong></td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$65.99 / 半年</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/87" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/87" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 
 <tr>
 <td align="center">香港</td>
 <td align="center">2 核</td>
-<td align="center">8192 MB</td>
-<td align="center">160 GB</td>
+<td align="center">2048 MB</td>
+<td align="center">40 GB</td>
 <td align="center">1 G</td>
 <td align="center">500GB / 月</td>
-<td align="center"><strong>$79.99 / 月</strong></td>
-<td align="center"><a href="https://affpass.com/go/bwg/64" rel="nofollow" target="_blank">购买</a></td>
+<td align="center"><strong>$89.99 / 月</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/95" rel="nofollow" target="_blank">购买</a></td>
 </tr>
 </tbody>
 </table>
