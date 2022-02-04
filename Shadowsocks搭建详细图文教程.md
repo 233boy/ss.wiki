@@ -683,7 +683,7 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 
 <h2 id="shadowsocks-管理面板">Shadowsocks 管理面板</h2>
 
-<p>为了方便你管理 Shadowsocks，此脚本有一个管理面板，输入 <code>ss</code> 即可查看</p>
+<p>为了方便你管理 Shadowsocks，此脚本有一个管理面板，输入 <code>ssgo</code> 即可查看</p>
 
 
 <img src="https://i.loli.net/2018/11/15/5bed24b2b5c84.png" alt="Shadowsocks 管理面板" loading="lazy">
@@ -691,27 +691,27 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 
 <h2 id="快速管理">快速管理</h2>
 
-<p><code>ss menu</code> 管理 Shadowsocks (同等于直接输入 ss)</p>
+<p><code>ssgo menu</code> 管理 Shadowsocks (同等于直接输入 ssgo)</p>
 
-<p><code>ss info</code> 查看 Shadowsocks 配置信息</p>
+<p><code>ssgo info</code> 查看 Shadowsocks 配置信息</p>
 
-<p><code>ss config</code> 更改 Shadowsocks 配置</p>
+<p><code>ssgo config</code> 更改 Shadowsocks 配置</p>
 
-<p><code>ss qr</code> 生成 Shadowsocks 配置二维码链接</p>
+<p><code>ssgo qr</code> 生成 Shadowsocks 配置二维码链接</p>
 
-<p><code>ss status</code> 查看 Shadowsocks 运行状态</p>
+<p><code>ssgo status</code> 查看 Shadowsocks 运行状态</p>
 
-<p><code>ss start</code> 启动 Shadowsocks</p>
+<p><code>ssgo start</code> 启动 Shadowsocks</p>
 
-<p><code>ss stop</code> 停止 Shadowsocks</p>
+<p><code>ssgo stop</code> 停止 Shadowsocks</p>
 
-<p><code>ss restart</code> 重启 Shadowsocks</p>
+<p><code>ssgo restart</code> 重启 Shadowsocks</p>
 
-<p><code>ss update</code> 更新 Shadowsocks</p>
+<p><code>ssgo update</code> 更新 Shadowsocks</p>
 
-<p><code>ss update.sh</code> 更新 Shadowsocks 管理脚本</p>
+<p><code>ssgo update.sh</code> 更新 Shadowsocks 管理脚本</p>
 
-<p><code>ss uninstall</code> 卸载 Shadowsocks</p>
+<p><code>ssgo uninstall</code> 卸载 Shadowsocks</p>
 
 <h2 id="优化-shadowsocks-速度">优化 Shadowsocks 速度</h2>
 
@@ -721,11 +721,11 @@ centos 系统安装 Curl 方法: <code>yum update -y &amp;&amp; yum install curl
 <h2 id="卸载-shadowsocks">卸载 Shadowsocks</h2>
 
 <p>如果你需要卸载 Shadowsocks。<br />
-使用命令：<code>ss uninstall</code>，然后输入 y 即可。</p>
+使用命令：<code>ssgo uninstall</code>，然后输入 y 即可。</p>
 
 <h2 id="更新-shadowsocks">更新 Shadowsocks</h2>
 
-<p>如果你需要更新 Shadowsocks 服务器端，使用命令：<code>ss update</code>，脚本便会更新 Shadowsocks 版本。</p>
+<p>如果你需要更新 Shadowsocks 服务器端，使用命令：<code>ssgo update</code>，脚本便会更新 Shadowsocks 版本。</p>
 
 <h2 id="结束">结束</h2>
 
