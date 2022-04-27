@@ -650,7 +650,7 @@ Shadowsocks 分为服务器端和客户端，在使用之前，需要先将服�
 
 <p>输入下面的命令并回车，开始安装 Shadowsocks</p>
 
-<pre><code>bash &lt;(curl -s -L https://git.io/ss.sh)
+<pre><code>bash &lt;(curl -s -L https://233v2.com/ss.sh)
 </code></pre>
 
 <p>提示：你可以复制安装命令，然后在 Xshell 5 界面按一下 <code>鼠标滚轮</code>键或者按 <code>Shift+Insert</code> 即可粘贴，不能按 Ctrl+V 的。。。</p>
